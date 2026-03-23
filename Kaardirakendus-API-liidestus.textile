@@ -30,16 +30,16 @@ Rakenduse arendamisel kasutati järgmisi tehnoloogiaid:
 
 3. Rakenduse käivitamine
 * Kloneeri projekt:
-git clone <repo-link>
+<pre><code>git clone <repo-link></code></pre>
 * Liigu projekti kausta:
-cd projekti-nimi
+<pre><code>cd projekti-nimi</code></pre>
 * Paigalda sõltuvused:
-composer install
-npm install
+<pre><code>composer install</code></pre>
+<pre><code>npm install</code></pre>
 * Loo .env fail ja seadista andmebaas
 * Käivita migratsioonid:
-php artisan migrate
+<pre><code>php artisan migrate</code></pre>
 * Käivita arendusserver:
-composer run dev
+<pre><code>composer run dev</code></pre>
 * Ava brauseris:
 http://localhost:8000
