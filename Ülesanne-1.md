@@ -1,2 +1,0 @@
-#  Ilmateenuse API liidestus
-
