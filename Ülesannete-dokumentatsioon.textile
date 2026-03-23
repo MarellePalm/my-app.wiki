@@ -6,16 +6,16 @@
 Rakendus koosneb kahest põhiosast: backend ja frontend.
 
 Backend (Laravel):
-Vastutab andmete töötlemise ja salvestamise eest
-Sisaldab markerite CRUD funktsioone (lisamine, muutmine, kustutamine)
-Kasutab andmebaasi tabelit markers
+* Vastutab andmete töötlemise ja salvestamise eest.
+* Sisaldab markerite CRUD funktsioone (lisamine, muutmine, kustutamine).
+* Kasutab andmebaasi tabelit markers.
 
 Frontend (Vue + Inertia):
 
-Kuvab kaardi Leafleti abil
-Kuvab markerid kaardil
-Võimaldab kasutajal lisada ja muuta markereid vormi kaudu
-Kasutab dialoogi akent markerite sisestamiseks
+* Kuvab kaardi Leafleti abil.
+* Kuvab markerid kaardil.
+* Võimaldab kasutajal lisada ja muuta markereid vormi kaudu.
+* Kasutab dialoogi akent markerite sisestamiseks.
 
 Andmed liiguvad backendi ja frontendi vahel Inertia.js abil.
 
@@ -23,13 +23,14 @@ Andmed liiguvad backendi ja frontendi vahel Inertia.js abil.
 
 Rakenduse arendamisel kasutati järgmisi tehnoloogiaid:
 
-Laravel – backend ja rakenduse loogika
-Vue 3 – frontend
-Inertia.js – backendi ja frontendi ühendamiseks
-Leaflet – kaardi kuvamiseks
-OpenStreetMap – kaardi andmed
-MySQL – andmebaas
-Tailwind CSS – kasutajaliidese kujundus
+* Laravel – backend ja rakenduse loogika
+* Vue 3 – frontend
+* Inertia.js – backendi ja frontendi ühendamiseks
+* Leaflet – kaardi kuvamiseks
+* OpenStreetMap – kaardi andmed
+* MySQL – andmebaas
+* Tailwind CSS – kasutajaliidese kujundus
+
 3. Rakenduse käivitamine
 Kloneeri projekt:
 git clone <repo-link>
