@@ -1,0 +1,1 @@
+Rakenduse ülesehitus
