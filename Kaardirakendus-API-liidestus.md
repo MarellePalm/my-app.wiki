@@ -1,16 +1,14 @@
-# Rakenduse dokumentatsioon
-
 ## 1. Rakenduse ülesehitus
 
 Rakendus koosneb kahest põhiosast: backend ja frontend.
 
-### Backend (Laravel)
+**Backend (Laravel)**
 
 * Vastutab andmete töötlemise ja salvestamise eest
 * Sisaldab markerite CRUD funktsioone (lisamine, muutmine, kustutamine)
 * Kasutab andmebaasi tabelit `markers`
 
-### Frontend (Vue + Inertia)
+**Frontend (Vue + Inertia)**
 
 * Kuvab kaardi Leafleti abil
 * Kuvab markerid kaardil
@@ -37,40 +35,40 @@ Rakenduse arendamisel kasutati järgmisi tehnoloogiaid:
 
 ## 3. Rakenduse käivitamine
 
-### Kloneeri projekt
+**Kloneeri projekt**
 
-```bash
+```bash id="gafnq1"
 git clone <repo-link>
 ```
 
-### Liigu projekti kausta
+**Liigu projekti kausta**
 
-```bash
+```bash id="k8r1yq"
 cd projekti-nimi
 ```
 
-### Paigalda sõltuvused
+**Paigalda sõltuvused**
 
-```bash
+```bash id="i6smke"
 composer install
 npm install
 ```
 
-### Loo `.env` fail ja seadista andmebaas
+**Loo `.env` fail ja seadista andmebaas**
 
-### Käivita migratsioonid
+**Käivita migratsioonid**
 
-```bash
+```bash id="r2j39h"
 php artisan migrate
 ```
 
-### Käivita arendusserver
+**Käivita arendusserver**
 
-```bash
+```bash id="t3k1wa"
 composer run dev
 ```
 
-### Ava brauseris
+**Ava brauseris**
 
 ```
 http://localhost:8000
