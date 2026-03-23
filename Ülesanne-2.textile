@@ -1,6 +1,3 @@
-# Ülesanne 1 
-
-# Ülesanne 2
 1. Rakenduse ülesehitus
 
 Rakendus koosneb kahest põhiosast: backend ja frontend.
@@ -32,18 +29,17 @@ Rakenduse arendamisel kasutati järgmisi tehnoloogiaid:
 * Tailwind CSS – kasutajaliidese kujundus
 
 3. Rakenduse käivitamine
-Kloneeri projekt:
+* Kloneeri projekt:
 git clone <repo-link>
-Liigu projekti kausta:
+* Liigu projekti kausta:
 cd projekti-nimi
-Paigalda sõltuvused:
+* Paigalda sõltuvused:
 composer install
 npm install
-Loo .env fail ja seadista andmebaas
-Käivita migratsioonid:
+* Loo .env fail ja seadista andmebaas
+* Käivita migratsioonid:
 php artisan migrate
-Käivita arendusserver:
-php artisan serve
-npm run dev
-Ava brauseris:
+* Käivita arendusserver:
+composer run dev
+* Ava brauseris:
 http://localhost:8000
