@@ -1,3 +1,4 @@
+# Rakenduse dokumentatsioon
 
 ## 1. Rakenduse ülesehitus
 
@@ -5,19 +6,18 @@ Rakendus koosneb kahest põhiosast: backend ja frontend.
 
 ### Backend (Laravel)
 
-* Vastutab ilmaandmete hankimise ja töötlemise eest
-* Teeb päringud OpenWeather API-le
-* Kasutab vahemälu (cache), et vähendada korduvaid API päringuid
-* Tagastab ilmaandmed JSON formaadis
+* Vastutab andmete töötlemise ja salvestamise eest
+* Sisaldab markerite CRUD funktsioone (lisamine, muutmine, kustutamine)
+* Kasutab andmebaasi tabelit `markers`
 
-### Frontend (Vue)
+### Frontend (Vue + Inertia)
 
-* Kuvab ilmaandmed kasutajale veebilehel
-* Võimaldab otsida ilma erinevate linnade ja riikide kohta
-* Kuvab temperatuuri, ilma kirjelduse ja ilmastikuikooni
-* Saadab päringud backendile Axios abil
+* Kuvab kaardi Leafleti abil
+* Kuvab markerid kaardil
+* Võimaldab kasutajal lisada ja muuta markereid vormi kaudu
+* Kasutab dialoogi akent markerite sisestamiseks
 
-Andmed liiguvad backendi ja frontendi vahel HTTP päringute kaudu.
+Andmed liiguvad backendi ja frontendi vahel Inertia.js abil.
 
 ---
 
@@ -27,9 +27,9 @@ Rakenduse arendamisel kasutati järgmisi tehnoloogiaid:
 
 * Laravel – backend ja rakenduse loogika
 * Vue 3 – frontend
-* Axios – HTTP päringute tegemiseks
-* OpenWeather API – ilmaandmete saamiseks
-* Laravel Cache – andmete vahemällu salvestamiseks
+* Inertia.js – backendi ja frontendi ühendamiseks
+* Leaflet – kaardi kuvamiseks
+* OpenStreetMap – kaardi andmed
 * MySQL – andmebaas
 * Tailwind CSS – kasutajaliidese kujundus
 
@@ -56,17 +56,7 @@ composer install
 npm install
 ```
 
-### Loo `.env` fail ja lisa API võti
-
-```env
-OPENWEATHER_API_KEY=siia_sinu_api_voti
-```
-
-### Genereeri rakenduse võti
-
-```bash
-php artisan key:generate
-```
+### Loo `.env` fail ja seadista andmebaas
 
 ### Käivita migratsioonid
 
