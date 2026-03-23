@@ -1,22 +1,25 @@
-1. Rakenduse ülesehitus
+## 1. Rakenduse ülesehitus
 
 Rakendus koosneb kahest põhiosast: backend ja frontend.
 
-Backend (Laravel):
-* Vastutab andmete töötlemise ja salvestamise eest.
-* Sisaldab markerite CRUD funktsioone (lisamine, muutmine, kustutamine).
-* Kasutab andmebaasi tabelit markers.
+### Backend (Laravel)
 
-Frontend (Vue + Inertia):
+* Vastutab andmete töötlemise ja salvestamise eest
+* Sisaldab markerite CRUD funktsioone (lisamine, muutmine, kustutamine)
+* Kasutab andmebaasi tabelit `markers`
 
-* Kuvab kaardi Leafleti abil.
-* Kuvab markerid kaardil.
-* Võimaldab kasutajal lisada ja muuta markereid vormi kaudu.
-* Kasutab dialoogi akent markerite sisestamiseks.
+### Frontend (Vue + Inertia)
+
+* Kuvab kaardi Leafleti abil
+* Kuvab markerid kaardil
+* Võimaldab kasutajal lisada ja muuta markereid vormi kaudu
+* Kasutab dialoogi akent markerite sisestamiseks
 
 Andmed liiguvad backendi ja frontendi vahel Inertia.js abil.
 
-2. Kasutatud tehnoloogiad
+---
+
+## 2. Kasutatud tehnoloogiad
 
 Rakenduse arendamisel kasutati järgmisi tehnoloogiaid:
 
@@ -28,18 +31,47 @@ Rakenduse arendamisel kasutati järgmisi tehnoloogiaid:
 * MySQL – andmebaas
 * Tailwind CSS – kasutajaliidese kujundus
 
-3. Rakenduse käivitamine
-* Kloneeri projekt:
-<pre><code>git clone <repo-link></code></pre>
-* Liigu projekti kausta:
-<pre><code>cd projekti-nimi</code></pre>
-* Paigalda sõltuvused:
-<pre><code>composer install</code></pre>
-<pre><code>npm install</code></pre>
-* Loo .env fail ja seadista andmebaas
-* Käivita migratsioonid:
-<pre><code>php artisan migrate</code></pre>
-* Käivita arendusserver:
-<pre><code>composer run dev</code></pre>
-* Ava brauseris:
+---
+
+## 3. Rakenduse käivitamine
+
+### Kloneeri projekt
+
+```bash
+git clone <repo-link>
+```
+
+### Liigu projekti kausta
+
+```bash
+cd projekti-nimi
+```
+
+### Paigalda sõltuvused
+
+```bash
+composer install
+npm install
+```
+
+### Loo `.env` fail ja seadista andmebaas
+
+### Käivita migratsioonid
+
+```bash
+php artisan migrate
+```
+
+### Käivita arendusserver
+
+```bash
+composer run dev
+```
+
+### Ava brauseris
+
+```
 http://localhost:8000
+```
+
+---
